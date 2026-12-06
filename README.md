@@ -81,10 +81,12 @@
 ## 📊 GitHub stats
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Atmankhyar&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Atmankhyar&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Atmankhyar&theme=tokyonight&hide_border=true)
+
+![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Atmankhyar&theme=tokyonight)
+
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Atmankhyar&theme=tokyonight) ![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Atmankhyar&theme=tokyonight)
 
 </div>
 
 <div align="center">💬 Open to Data Engineering / ML / AI internship opportunities. Let's connect!</div>
-
